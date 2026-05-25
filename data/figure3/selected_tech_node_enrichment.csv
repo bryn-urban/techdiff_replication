@@ -1,0 +1,1305 @@
+node_id,tech_field,enrichment_score
+cube100_cluster0,Computer technology,0.0
+cube100_cluster0,Semiconductors,0.0
+cube100_cluster0,Civil engineering,0.0
+cube100_cluster0,Food chemistry,0.0
+cube100_cluster1,Computer technology,0.43653814286493503
+cube100_cluster1,Semiconductors,0.0
+cube100_cluster1,Civil engineering,0.0
+cube100_cluster1,Food chemistry,0.0
+cube101_cluster0,Computer technology,0.0
+cube101_cluster0,Semiconductors,0.0
+cube101_cluster0,Civil engineering,0.0
+cube101_cluster0,Food chemistry,0.0
+cube101_cluster1,Computer technology,0.6818205092108963
+cube101_cluster1,Semiconductors,0.0
+cube101_cluster1,Civil engineering,0.0
+cube101_cluster1,Food chemistry,0.0
+cube102_cluster0,Computer technology,0.0
+cube102_cluster0,Semiconductors,0.0
+cube102_cluster0,Civil engineering,0.0
+cube102_cluster0,Food chemistry,0.0
+cube102_cluster1,Computer technology,0.6178679205907467
+cube102_cluster1,Semiconductors,0.0
+cube102_cluster1,Civil engineering,0.0
+cube102_cluster1,Food chemistry,0.0
+cube103_cluster0,Computer technology,0.0
+cube103_cluster0,Semiconductors,0.0
+cube103_cluster0,Civil engineering,0.0
+cube103_cluster0,Food chemistry,0.0
+cube103_cluster1,Computer technology,0.0
+cube103_cluster1,Semiconductors,0.0
+cube103_cluster1,Civil engineering,0.0
+cube103_cluster1,Food chemistry,0.0
+cube104_cluster0,Computer technology,0.0
+cube104_cluster0,Semiconductors,0.0
+cube104_cluster0,Civil engineering,0.0
+cube104_cluster0,Food chemistry,0.0
+cube104_cluster1,Computer technology,0.0
+cube104_cluster1,Semiconductors,0.0
+cube104_cluster1,Civil engineering,0.0
+cube104_cluster1,Food chemistry,0.0
+cube105_cluster0,Computer technology,0.0
+cube105_cluster0,Semiconductors,0.0
+cube105_cluster0,Civil engineering,0.0
+cube105_cluster0,Food chemistry,1.0
+cube105_cluster1,Computer technology,0.0
+cube105_cluster1,Semiconductors,0.0
+cube105_cluster1,Civil engineering,0.0
+cube105_cluster1,Food chemistry,0.0
+cube106_cluster0,Computer technology,0.0
+cube106_cluster0,Semiconductors,0.0
+cube106_cluster0,Civil engineering,0.0
+cube106_cluster0,Food chemistry,0.8995265133781704
+cube106_cluster1,Computer technology,0.0
+cube106_cluster1,Semiconductors,0.0
+cube106_cluster1,Civil engineering,0.0
+cube106_cluster1,Food chemistry,1.0
+cube107_cluster0,Computer technology,0.0
+cube107_cluster0,Semiconductors,0.0
+cube107_cluster0,Civil engineering,0.0
+cube107_cluster0,Food chemistry,0.0
+cube107_cluster1,Computer technology,0.0
+cube107_cluster1,Semiconductors,0.0
+cube107_cluster1,Civil engineering,0.0
+cube107_cluster1,Food chemistry,1.0
+cube108_cluster0,Computer technology,0.0
+cube108_cluster0,Semiconductors,0.0
+cube108_cluster0,Civil engineering,0.0
+cube108_cluster0,Food chemistry,1.0
+cube108_cluster1,Computer technology,0.0
+cube108_cluster1,Semiconductors,0.0
+cube108_cluster1,Civil engineering,0.0
+cube108_cluster1,Food chemistry,0.43653814286493503
+cube109_cluster0,Computer technology,0.0
+cube109_cluster0,Semiconductors,0.0
+cube109_cluster0,Civil engineering,0.0
+cube109_cluster0,Food chemistry,1.0
+cube109_cluster1,Computer technology,0.0
+cube109_cluster1,Semiconductors,0.0
+cube109_cluster1,Civil engineering,0.7991976983165583
+cube109_cluster1,Food chemistry,1.0
+cube10_cluster0,Computer technology,0.0
+cube10_cluster0,Semiconductors,0.0
+cube10_cluster0,Civil engineering,0.0
+cube10_cluster0,Food chemistry,0.0
+cube10_cluster1,Computer technology,0.0
+cube10_cluster1,Semiconductors,0.0
+cube10_cluster1,Civil engineering,0.0
+cube10_cluster1,Food chemistry,0.0
+cube110_cluster0,Computer technology,0.0
+cube110_cluster0,Semiconductors,0.0
+cube110_cluster0,Civil engineering,0.5897650249687658
+cube110_cluster0,Food chemistry,1.0
+cube110_cluster1,Computer technology,0.0
+cube110_cluster1,Semiconductors,0.0
+cube110_cluster1,Civil engineering,0.0
+cube110_cluster1,Food chemistry,0.9998553284397824
+cube111_cluster0,Computer technology,0.0
+cube111_cluster0,Semiconductors,0.0
+cube111_cluster0,Civil engineering,0.0
+cube111_cluster0,Food chemistry,1.0
+cube111_cluster1,Computer technology,0.0
+cube111_cluster1,Semiconductors,0.0
+cube111_cluster1,Civil engineering,0.0
+cube111_cluster1,Food chemistry,0.9998553284397824
+cube112_cluster0,Computer technology,0.0
+cube112_cluster0,Semiconductors,0.0
+cube112_cluster0,Civil engineering,0.0
+cube112_cluster0,Food chemistry,0.8408379188253393
+cube112_cluster1,Computer technology,0.0
+cube112_cluster1,Semiconductors,0.0
+cube112_cluster1,Civil engineering,0.0
+cube112_cluster1,Food chemistry,0.5897650249687658
+cube113_cluster0,Computer technology,0.0
+cube113_cluster0,Semiconductors,0.0
+cube113_cluster0,Civil engineering,0.0
+cube113_cluster0,Food chemistry,0.5897650249687658
+cube113_cluster1,Computer technology,0.0
+cube113_cluster1,Semiconductors,0.0
+cube113_cluster1,Civil engineering,0.0
+cube113_cluster1,Food chemistry,0.0
+cube114_cluster0,Computer technology,0.0
+cube114_cluster0,Semiconductors,0.0
+cube114_cluster0,Civil engineering,0.7181967356523588
+cube114_cluster0,Food chemistry,0.4695771866973179
+cube114_cluster1,Computer technology,0.0
+cube114_cluster1,Semiconductors,0.0
+cube114_cluster1,Civil engineering,0.0
+cube114_cluster1,Food chemistry,0.0
+cube115_cluster0,Computer technology,0.0
+cube115_cluster0,Semiconductors,0.0
+cube115_cluster0,Civil engineering,0.45211702323200365
+cube115_cluster0,Food chemistry,0.0
+cube115_cluster1,Computer technology,0.0
+cube115_cluster1,Semiconductors,0.0
+cube115_cluster1,Civil engineering,0.0
+cube115_cluster1,Food chemistry,0.0
+cube116_cluster0,Computer technology,0.0
+cube116_cluster0,Semiconductors,0.0
+cube116_cluster0,Civil engineering,0.0
+cube116_cluster0,Food chemistry,0.0
+cube116_cluster1,Computer technology,1.0
+cube116_cluster1,Semiconductors,0.5075528093454119
+cube116_cluster1,Civil engineering,0.0
+cube116_cluster1,Food chemistry,0.0
+cube117_cluster0,Computer technology,0.0
+cube117_cluster0,Semiconductors,0.5524458382936157
+cube117_cluster0,Civil engineering,0.0
+cube117_cluster0,Food chemistry,0.0
+cube117_cluster1,Computer technology,1.0
+cube117_cluster1,Semiconductors,0.4733369794867553
+cube117_cluster1,Civil engineering,0.0
+cube117_cluster1,Food chemistry,0.0
+cube118_cluster0,Computer technology,0.0
+cube118_cluster0,Semiconductors,0.0
+cube118_cluster0,Civil engineering,0.0
+cube118_cluster0,Food chemistry,0.0
+cube118_cluster1,Computer technology,0.0
+cube118_cluster1,Semiconductors,0.0
+cube118_cluster1,Civil engineering,0.0
+cube118_cluster1,Food chemistry,0.0
+cube119_cluster0,Computer technology,0.0
+cube119_cluster0,Semiconductors,0.0
+cube119_cluster0,Civil engineering,0.0
+cube119_cluster0,Food chemistry,0.0
+cube119_cluster1,Computer technology,0.0
+cube119_cluster1,Semiconductors,0.0
+cube119_cluster1,Civil engineering,0.0
+cube119_cluster1,Food chemistry,0.0
+cube11_cluster0,Computer technology,0.0
+cube11_cluster0,Semiconductors,0.0
+cube11_cluster0,Civil engineering,0.0
+cube11_cluster0,Food chemistry,0.0
+cube11_cluster1,Computer technology,0.0
+cube11_cluster1,Semiconductors,0.0
+cube11_cluster1,Civil engineering,0.0
+cube11_cluster1,Food chemistry,0.0
+cube122_cluster0,Computer technology,0.0
+cube122_cluster0,Semiconductors,0.0
+cube122_cluster0,Civil engineering,0.0
+cube122_cluster0,Food chemistry,0.0
+cube122_cluster1,Computer technology,0.0
+cube122_cluster1,Semiconductors,0.0
+cube122_cluster1,Civil engineering,0.0
+cube122_cluster1,Food chemistry,0.0
+cube123_cluster0,Computer technology,0.0
+cube123_cluster0,Semiconductors,0.0
+cube123_cluster0,Civil engineering,0.666570218959855
+cube123_cluster0,Food chemistry,1.0
+cube123_cluster1,Computer technology,0.0
+cube123_cluster1,Semiconductors,0.0
+cube123_cluster1,Civil engineering,0.0
+cube123_cluster1,Food chemistry,0.5398514736405031
+cube124_cluster0,Computer technology,0.0
+cube124_cluster0,Semiconductors,0.0
+cube124_cluster0,Civil engineering,0.8995265133781704
+cube124_cluster0,Food chemistry,1.0
+cube124_cluster1,Computer technology,0.0
+cube124_cluster1,Semiconductors,0.0
+cube124_cluster1,Civil engineering,1.0
+cube124_cluster1,Food chemistry,1.0
+cube125_cluster0,Computer technology,0.0
+cube125_cluster0,Semiconductors,0.0
+cube125_cluster0,Civil engineering,0.9998553284397824
+cube125_cluster0,Food chemistry,1.0
+cube125_cluster1,Computer technology,0.0
+cube125_cluster1,Semiconductors,0.0
+cube125_cluster1,Civil engineering,0.0
+cube125_cluster1,Food chemistry,1.0
+cube126_cluster0,Computer technology,0.0
+cube126_cluster0,Semiconductors,0.0
+cube126_cluster0,Civil engineering,1.0
+cube126_cluster0,Food chemistry,1.0
+cube126_cluster1,Computer technology,0.0
+cube126_cluster1,Semiconductors,0.0
+cube126_cluster1,Civil engineering,0.0
+cube126_cluster1,Food chemistry,0.9998553284397824
+cube127_cluster0,Computer technology,0.0
+cube127_cluster0,Semiconductors,0.0
+cube127_cluster0,Civil engineering,1.0
+cube127_cluster0,Food chemistry,1.0
+cube127_cluster1,Computer technology,0.0
+cube127_cluster1,Semiconductors,0.0
+cube127_cluster1,Civil engineering,0.0
+cube127_cluster1,Food chemistry,0.0
+cube128_cluster0,Computer technology,0.0
+cube128_cluster0,Semiconductors,0.0
+cube128_cluster0,Civil engineering,1.0
+cube128_cluster0,Food chemistry,1.0
+cube128_cluster1,Computer technology,0.0
+cube128_cluster1,Semiconductors,0.0
+cube128_cluster1,Civil engineering,0.0
+cube128_cluster1,Food chemistry,0.0
+cube129_cluster0,Computer technology,0.0
+cube129_cluster0,Semiconductors,0.9998553284397824
+cube129_cluster0,Civil engineering,1.0
+cube129_cluster0,Food chemistry,0.7991976983165583
+cube129_cluster1,Computer technology,0.0
+cube129_cluster1,Semiconductors,0.0
+cube129_cluster1,Civil engineering,1.0
+cube129_cluster1,Food chemistry,0.7991976983165583
+cube12_cluster0,Computer technology,0.0
+cube12_cluster0,Semiconductors,0.0
+cube12_cluster0,Civil engineering,0.0
+cube12_cluster0,Food chemistry,0.0
+cube12_cluster1,Computer technology,0.0
+cube12_cluster1,Semiconductors,0.0
+cube12_cluster1,Civil engineering,0.0
+cube12_cluster1,Food chemistry,0.0
+cube130_cluster0,Computer technology,0.0
+cube130_cluster0,Semiconductors,1.0
+cube130_cluster0,Civil engineering,1.0
+cube130_cluster0,Food chemistry,0.7991976983165583
+cube130_cluster1,Computer technology,1.0
+cube130_cluster1,Semiconductors,0.7668990340214671
+cube130_cluster1,Civil engineering,0.0
+cube130_cluster1,Food chemistry,0.0
+cube131_cluster0,Computer technology,0.0
+cube131_cluster0,Semiconductors,1.0
+cube131_cluster0,Civil engineering,1.0
+cube131_cluster0,Food chemistry,0.0
+cube131_cluster1,Computer technology,1.0
+cube131_cluster1,Semiconductors,0.7668990340214671
+cube131_cluster1,Civil engineering,0.0
+cube131_cluster1,Food chemistry,0.0
+cube132_cluster0,Computer technology,1.0
+cube132_cluster0,Semiconductors,0.5662414038982428
+cube132_cluster0,Civil engineering,0.0
+cube132_cluster0,Food chemistry,0.0
+cube132_cluster1,Computer technology,0.0
+cube132_cluster1,Semiconductors,0.8995265133781704
+cube132_cluster1,Civil engineering,0.4554446153899319
+cube132_cluster1,Food chemistry,0.0
+cube134_cluster0,Computer technology,0.46233848418548573
+cube134_cluster0,Semiconductors,0.0
+cube134_cluster0,Civil engineering,0.0
+cube134_cluster0,Food chemistry,0.0
+cube134_cluster1,Computer technology,0.0
+cube134_cluster1,Semiconductors,0.0
+cube134_cluster1,Civil engineering,0.0
+cube134_cluster1,Food chemistry,0.0
+cube135_cluster0,Computer technology,0.0
+cube135_cluster0,Semiconductors,0.0
+cube135_cluster0,Civil engineering,0.0
+cube135_cluster0,Food chemistry,0.0
+cube135_cluster1,Computer technology,0.0
+cube135_cluster1,Semiconductors,0.0
+cube135_cluster1,Civil engineering,0.8995265133781704
+cube135_cluster1,Food chemistry,0.8408379188253393
+cube136_cluster0,Computer technology,0.0
+cube136_cluster0,Semiconductors,0.0
+cube136_cluster0,Civil engineering,1.0
+cube136_cluster0,Food chemistry,1.0
+cube136_cluster1,Computer technology,0.0
+cube136_cluster1,Semiconductors,0.0
+cube136_cluster1,Civil engineering,0.9998553284397824
+cube136_cluster1,Food chemistry,0.8408379188253393
+cube137_cluster0,Computer technology,0.0
+cube137_cluster0,Semiconductors,0.0
+cube137_cluster0,Civil engineering,1.0
+cube137_cluster0,Food chemistry,1.0
+cube137_cluster1,Computer technology,0.0
+cube137_cluster1,Semiconductors,0.0
+cube137_cluster1,Civil engineering,1.0
+cube137_cluster1,Food chemistry,1.0
+cube138_cluster0,Computer technology,0.0
+cube138_cluster0,Semiconductors,0.0
+cube138_cluster0,Civil engineering,1.0
+cube138_cluster0,Food chemistry,1.0
+cube138_cluster1,Computer technology,0.0
+cube138_cluster1,Semiconductors,0.0
+cube138_cluster1,Civil engineering,0.8995265133781704
+cube138_cluster1,Food chemistry,1.0
+cube139_cluster0,Computer technology,0.0
+cube139_cluster0,Semiconductors,0.0
+cube139_cluster0,Civil engineering,1.0
+cube139_cluster0,Food chemistry,1.0
+cube139_cluster1,Computer technology,0.0
+cube139_cluster1,Semiconductors,0.0
+cube139_cluster1,Civil engineering,1.0
+cube139_cluster1,Food chemistry,1.0
+cube13_cluster0,Computer technology,0.0
+cube13_cluster0,Semiconductors,0.0
+cube13_cluster0,Civil engineering,0.0
+cube13_cluster0,Food chemistry,0.0
+cube13_cluster1,Computer technology,0.0
+cube13_cluster1,Semiconductors,0.0
+cube13_cluster1,Civil engineering,0.0
+cube13_cluster1,Food chemistry,0.0
+cube140_cluster0,Computer technology,0.0
+cube140_cluster0,Semiconductors,0.5075528093454119
+cube140_cluster0,Civil engineering,1.0
+cube140_cluster0,Food chemistry,1.0
+cube140_cluster1,Computer technology,0.0
+cube140_cluster1,Semiconductors,0.0
+cube140_cluster1,Civil engineering,1.0
+cube140_cluster1,Food chemistry,1.0
+cube141_cluster0,Computer technology,0.0
+cube141_cluster0,Semiconductors,0.8995265133781704
+cube141_cluster0,Civil engineering,1.0
+cube141_cluster0,Food chemistry,1.0
+cube141_cluster1,Computer technology,0.0
+cube141_cluster1,Semiconductors,0.0
+cube141_cluster1,Civil engineering,1.0
+cube141_cluster1,Food chemistry,1.0
+cube142_cluster0,Computer technology,0.5814916941492843
+cube142_cluster0,Semiconductors,0.9998553284397824
+cube142_cluster0,Civil engineering,1.0
+cube142_cluster0,Food chemistry,0.9998553284397824
+cube142_cluster1,Computer technology,0.0
+cube142_cluster1,Semiconductors,0.7181967356523588
+cube142_cluster1,Civil engineering,0.8995265133781704
+cube142_cluster1,Food chemistry,0.0
+cube143_cluster0,Computer technology,0.0
+cube143_cluster0,Semiconductors,1.0
+cube143_cluster0,Civil engineering,1.0
+cube143_cluster0,Food chemistry,0.8408379188253393
+cube143_cluster1,Computer technology,1.0
+cube143_cluster1,Semiconductors,0.9998553284397824
+cube143_cluster1,Civil engineering,0.0
+cube143_cluster1,Food chemistry,0.0
+cube144_cluster0,Computer technology,0.4894362099071537
+cube144_cluster0,Semiconductors,1.0
+cube144_cluster0,Civil engineering,1.0
+cube144_cluster0,Food chemistry,0.0
+cube144_cluster1,Computer technology,1.0
+cube144_cluster1,Semiconductors,1.0
+cube144_cluster1,Civil engineering,0.0
+cube144_cluster1,Food chemistry,0.0
+cube146_cluster0,Computer technology,0.0
+cube146_cluster0,Semiconductors,0.0
+cube146_cluster0,Civil engineering,0.0
+cube146_cluster0,Food chemistry,0.0
+cube146_cluster1,Computer technology,0.0
+cube146_cluster1,Semiconductors,0.0
+cube146_cluster1,Civil engineering,0.0
+cube146_cluster1,Food chemistry,0.0
+cube148_cluster0,Computer technology,0.0
+cube148_cluster0,Semiconductors,0.0
+cube148_cluster0,Civil engineering,1.0
+cube148_cluster0,Food chemistry,1.0
+cube148_cluster1,Computer technology,0.0
+cube148_cluster1,Semiconductors,0.0
+cube148_cluster1,Civil engineering,0.9998553284397824
+cube148_cluster1,Food chemistry,0.8995265133781704
+cube149_cluster0,Computer technology,0.0
+cube149_cluster0,Semiconductors,0.0
+cube149_cluster0,Civil engineering,1.0
+cube149_cluster0,Food chemistry,1.0
+cube149_cluster1,Computer technology,0.0
+cube149_cluster1,Semiconductors,0.0
+cube149_cluster1,Civil engineering,0.8995265133781704
+cube149_cluster1,Food chemistry,0.8995265133781704
+cube14_cluster0,Computer technology,0.0
+cube14_cluster0,Semiconductors,0.0
+cube14_cluster0,Civil engineering,0.0
+cube14_cluster0,Food chemistry,0.0
+cube14_cluster1,Computer technology,0.0
+cube14_cluster1,Semiconductors,0.0
+cube14_cluster1,Civil engineering,0.0
+cube14_cluster1,Food chemistry,0.0
+cube150_cluster0,Computer technology,0.0
+cube150_cluster0,Semiconductors,0.0
+cube150_cluster0,Civil engineering,1.0
+cube150_cluster0,Food chemistry,1.0
+cube150_cluster1,Computer technology,0.0
+cube150_cluster1,Semiconductors,0.0
+cube150_cluster1,Civil engineering,1.0
+cube150_cluster1,Food chemistry,1.0
+cube151_cluster0,Computer technology,0.0
+cube151_cluster0,Semiconductors,0.0
+cube151_cluster0,Civil engineering,1.0
+cube151_cluster0,Food chemistry,1.0
+cube151_cluster1,Computer technology,0.0
+cube151_cluster1,Semiconductors,0.0
+cube151_cluster1,Civil engineering,1.0
+cube151_cluster1,Food chemistry,1.0
+cube152_cluster0,Computer technology,0.5175391055291346
+cube152_cluster0,Semiconductors,0.6178679205907467
+cube152_cluster0,Civil engineering,1.0
+cube152_cluster0,Food chemistry,1.0
+cube152_cluster1,Computer technology,0.0
+cube152_cluster1,Semiconductors,0.0
+cube152_cluster1,Civil engineering,1.0
+cube152_cluster1,Food chemistry,1.0
+cube153_cluster0,Computer technology,0.0
+cube153_cluster0,Semiconductors,0.5736657945483674
+cube153_cluster0,Civil engineering,1.0
+cube153_cluster0,Food chemistry,1.0
+cube153_cluster1,Computer technology,0.5591793260379156
+cube153_cluster1,Semiconductors,0.6178679205907467
+cube153_cluster1,Civil engineering,1.0
+cube153_cluster1,Food chemistry,1.0
+cube154_cluster0,Computer technology,1.0
+cube154_cluster0,Semiconductors,1.0
+cube154_cluster0,Civil engineering,1.0
+cube154_cluster0,Food chemistry,1.0
+cube154_cluster1,Computer technology,0.607881624407024
+cube154_cluster1,Semiconductors,0.9998553284397824
+cube154_cluster1,Civil engineering,1.0
+cube154_cluster1,Food chemistry,0.9998553284397824
+cube155_cluster0,Computer technology,1.0
+cube155_cluster0,Semiconductors,1.0
+cube155_cluster0,Civil engineering,1.0
+cube155_cluster0,Food chemistry,0.5814916941492843
+cube155_cluster1,Computer technology,1.0
+cube155_cluster1,Semiconductors,0.6988688832549462
+cube155_cluster1,Civil engineering,0.0
+cube155_cluster1,Food chemistry,0.0
+cube156_cluster0,Computer technology,0.7668990340214671
+cube156_cluster0,Semiconductors,1.0
+cube156_cluster0,Civil engineering,1.0
+cube156_cluster0,Food chemistry,0.0
+cube156_cluster1,Computer technology,1.0
+cube156_cluster1,Semiconductors,0.8995265133781704
+cube156_cluster1,Civil engineering,0.0
+cube156_cluster1,Food chemistry,0.0
+cube158_cluster0,Computer technology,1.0
+cube158_cluster0,Semiconductors,0.9998553284397824
+cube158_cluster0,Civil engineering,1.0
+cube158_cluster0,Food chemistry,0.0
+cube158_cluster1,Computer technology,0.0
+cube158_cluster1,Semiconductors,0.0
+cube158_cluster1,Civil engineering,0.0
+cube158_cluster1,Food chemistry,0.0
+cube159_cluster0,Computer technology,0.0
+cube159_cluster0,Semiconductors,0.0
+cube159_cluster0,Civil engineering,1.0
+cube159_cluster0,Food chemistry,0.0
+cube159_cluster1,Computer technology,0.0
+cube159_cluster1,Semiconductors,0.5228030995964532
+cube159_cluster1,Civil engineering,0.8408379188253393
+cube159_cluster1,Food chemistry,0.0
+cube15_cluster0,Computer technology,0.0
+cube15_cluster0,Semiconductors,0.0
+cube15_cluster0,Civil engineering,0.0
+cube15_cluster0,Food chemistry,0.0
+cube15_cluster1,Computer technology,0.0
+cube15_cluster1,Semiconductors,0.0
+cube15_cluster1,Civil engineering,0.0
+cube15_cluster1,Food chemistry,0.0
+cube160_cluster0,Computer technology,0.0
+cube160_cluster0,Semiconductors,0.0
+cube160_cluster0,Civil engineering,1.0
+cube160_cluster0,Food chemistry,0.0
+cube160_cluster1,Computer technology,0.0
+cube160_cluster1,Semiconductors,0.5460117175307942
+cube160_cluster1,Civil engineering,0.8408379188253393
+cube160_cluster1,Food chemistry,0.0
+cube161_cluster0,Computer technology,0.0
+cube161_cluster0,Semiconductors,0.0
+cube161_cluster0,Civil engineering,1.0
+cube161_cluster0,Food chemistry,0.666570218959855
+cube161_cluster1,Computer technology,0.0
+cube161_cluster1,Semiconductors,0.0
+cube161_cluster1,Civil engineering,1.0
+cube161_cluster1,Food chemistry,1.0
+cube162_cluster0,Computer technology,0.0
+cube162_cluster0,Semiconductors,0.0
+cube162_cluster0,Civil engineering,1.0
+cube162_cluster0,Food chemistry,0.6178679205907467
+cube162_cluster1,Computer technology,0.0
+cube162_cluster1,Semiconductors,0.0
+cube162_cluster1,Civil engineering,1.0
+cube162_cluster1,Food chemistry,1.0
+cube163_cluster0,Computer technology,0.6527746533552278
+cube163_cluster0,Semiconductors,0.4982112531317221
+cube163_cluster0,Civil engineering,1.0
+cube163_cluster0,Food chemistry,0.7991976983165583
+cube163_cluster1,Computer technology,0.0
+cube163_cluster1,Semiconductors,0.0
+cube163_cluster1,Civil engineering,1.0
+cube163_cluster1,Food chemistry,0.628594596311761
+cube164_cluster0,Computer technology,0.4937572437407847
+cube164_cluster0,Semiconductors,0.4336139245415396
+cube164_cluster0,Civil engineering,1.0
+cube164_cluster0,Food chemistry,1.0
+cube164_cluster1,Computer technology,0.607881624407024
+cube164_cluster1,Semiconductors,0.5124598516068021
+cube164_cluster1,Civil engineering,1.0
+cube164_cluster1,Food chemistry,0.9998553284397824
+cube165_cluster0,Computer technology,1.0
+cube165_cluster0,Semiconductors,1.0
+cube165_cluster0,Civil engineering,1.0
+cube165_cluster0,Food chemistry,1.0
+cube165_cluster1,Computer technology,0.5028066830360568
+cube165_cluster1,Semiconductors,0.4456829024691822
+cube165_cluster1,Civil engineering,1.0
+cube165_cluster1,Food chemistry,1.0
+cube166_cluster0,Computer technology,1.0
+cube166_cluster0,Semiconductors,1.0
+cube166_cluster0,Civil engineering,1.0
+cube166_cluster0,Food chemistry,0.6988688832549462
+cube166_cluster1,Computer technology,1.0
+cube166_cluster1,Semiconductors,0.628594596311761
+cube166_cluster1,Civil engineering,0.0
+cube166_cluster1,Food chemistry,0.0
+cube167_cluster0,Computer technology,1.0
+cube167_cluster0,Semiconductors,1.0
+cube167_cluster0,Civil engineering,1.0
+cube167_cluster0,Food chemistry,0.4336139245415396
+cube167_cluster1,Computer technology,1.0
+cube167_cluster1,Semiconductors,0.5897650249687658
+cube167_cluster1,Civil engineering,0.0
+cube167_cluster1,Food chemistry,0.0
+cube168_cluster0,Computer technology,0.9998553284397824
+cube168_cluster0,Semiconductors,1.0
+cube168_cluster0,Civil engineering,1.0
+cube168_cluster0,Food chemistry,0.0
+cube168_cluster1,Computer technology,0.9998553284397824
+cube168_cluster1,Semiconductors,1.0
+cube168_cluster1,Civil engineering,1.0
+cube168_cluster1,Food chemistry,0.4588505109763036
+cube169_cluster0,Computer technology,1.0
+cube169_cluster0,Semiconductors,1.0
+cube169_cluster0,Civil engineering,1.0
+cube169_cluster0,Food chemistry,0.0
+cube169_cluster1,Computer technology,1.0
+cube169_cluster1,Semiconductors,0.7991976983165583
+cube169_cluster1,Civil engineering,1.0
+cube169_cluster1,Food chemistry,0.0
+cube16_cluster0,Computer technology,0.0
+cube16_cluster0,Semiconductors,0.0
+cube16_cluster0,Civil engineering,0.0
+cube16_cluster0,Food chemistry,0.0
+cube16_cluster1,Computer technology,0.0
+cube16_cluster1,Semiconductors,0.0
+cube16_cluster1,Civil engineering,0.0
+cube16_cluster1,Food chemistry,0.0
+cube174_cluster0,Computer technology,0.8995265133781704
+cube174_cluster0,Semiconductors,1.0
+cube174_cluster0,Civil engineering,1.0
+cube174_cluster0,Food chemistry,0.0
+cube174_cluster1,Computer technology,1.0
+cube174_cluster1,Semiconductors,1.0
+cube174_cluster1,Civil engineering,1.0
+cube174_cluster1,Food chemistry,0.0
+cube175_cluster0,Computer technology,0.8408379188253393
+cube175_cluster0,Semiconductors,1.0
+cube175_cluster0,Civil engineering,1.0
+cube175_cluster0,Food chemistry,0.0
+cube175_cluster1,Computer technology,1.0
+cube175_cluster1,Semiconductors,1.0
+cube175_cluster1,Civil engineering,1.0
+cube175_cluster1,Food chemistry,0.0
+cube177_cluster0,Computer technology,1.0
+cube177_cluster0,Semiconductors,0.7991976983165583
+cube177_cluster0,Civil engineering,1.0
+cube177_cluster0,Food chemistry,0.0
+cube177_cluster1,Computer technology,1.0
+cube177_cluster1,Semiconductors,1.0
+cube177_cluster1,Civil engineering,1.0
+cube177_cluster1,Food chemistry,0.0
+cube17_cluster0,Computer technology,0.0
+cube17_cluster0,Semiconductors,0.0
+cube17_cluster0,Civil engineering,0.0
+cube17_cluster0,Food chemistry,0.0
+cube17_cluster1,Computer technology,0.0
+cube17_cluster1,Semiconductors,0.0
+cube17_cluster1,Civil engineering,0.0
+cube17_cluster1,Food chemistry,0.0
+cube18_cluster0,Computer technology,0.0
+cube18_cluster0,Semiconductors,0.0
+cube18_cluster0,Civil engineering,0.0
+cube18_cluster0,Food chemistry,0.0
+cube18_cluster1,Computer technology,0.0
+cube18_cluster1,Semiconductors,0.0
+cube18_cluster1,Civil engineering,0.0
+cube18_cluster1,Food chemistry,0.0
+cube19_cluster0,Computer technology,0.0
+cube19_cluster0,Semiconductors,0.0
+cube19_cluster0,Civil engineering,0.0
+cube19_cluster0,Food chemistry,0.0
+cube19_cluster1,Computer technology,0.0
+cube19_cluster1,Semiconductors,0.0
+cube19_cluster1,Civil engineering,0.0
+cube19_cluster1,Food chemistry,0.0
+cube1_cluster0,Computer technology,0.0
+cube1_cluster0,Semiconductors,0.0
+cube1_cluster0,Civil engineering,0.0
+cube1_cluster0,Food chemistry,0.0
+cube1_cluster1,Computer technology,0.0
+cube1_cluster1,Semiconductors,0.0
+cube1_cluster1,Civil engineering,0.0
+cube1_cluster1,Food chemistry,0.0
+cube20_cluster0,Computer technology,0.0
+cube20_cluster0,Semiconductors,0.0
+cube20_cluster0,Civil engineering,0.0
+cube20_cluster0,Food chemistry,0.0
+cube20_cluster1,Computer technology,0.0
+cube20_cluster1,Semiconductors,0.0
+cube20_cluster1,Civil engineering,0.0
+cube20_cluster1,Food chemistry,0.0
+cube21_cluster0,Computer technology,0.0
+cube21_cluster0,Semiconductors,0.0
+cube21_cluster0,Civil engineering,0.0
+cube21_cluster0,Food chemistry,0.0
+cube21_cluster1,Computer technology,0.0
+cube21_cluster1,Semiconductors,0.0
+cube21_cluster1,Civil engineering,0.0
+cube21_cluster1,Food chemistry,0.0
+cube22_cluster0,Computer technology,0.0
+cube22_cluster0,Semiconductors,0.0
+cube22_cluster0,Civil engineering,0.0
+cube22_cluster0,Food chemistry,0.0
+cube22_cluster1,Computer technology,0.0
+cube22_cluster1,Semiconductors,0.0
+cube22_cluster1,Civil engineering,0.0
+cube22_cluster1,Food chemistry,0.0
+cube23_cluster0,Computer technology,0.0
+cube23_cluster0,Semiconductors,0.0
+cube23_cluster0,Civil engineering,0.0
+cube23_cluster0,Food chemistry,0.0
+cube23_cluster1,Computer technology,0.0
+cube23_cluster1,Semiconductors,0.0
+cube23_cluster1,Civil engineering,0.0
+cube23_cluster1,Food chemistry,0.0
+cube25_cluster0,Computer technology,0.0
+cube25_cluster0,Semiconductors,0.0
+cube25_cluster0,Civil engineering,0.0
+cube25_cluster0,Food chemistry,0.0
+cube25_cluster1,Computer technology,0.0
+cube25_cluster1,Semiconductors,0.0
+cube25_cluster1,Civil engineering,0.0
+cube25_cluster1,Food chemistry,0.0
+cube26_cluster0,Computer technology,0.0
+cube26_cluster0,Semiconductors,0.0
+cube26_cluster0,Civil engineering,0.0
+cube26_cluster0,Food chemistry,0.0
+cube26_cluster1,Computer technology,0.0
+cube26_cluster1,Semiconductors,0.0
+cube26_cluster1,Civil engineering,0.0
+cube26_cluster1,Food chemistry,0.0
+cube27_cluster0,Computer technology,0.0
+cube27_cluster0,Semiconductors,0.0
+cube27_cluster0,Civil engineering,0.0
+cube27_cluster0,Food chemistry,0.0
+cube27_cluster1,Computer technology,0.0
+cube27_cluster1,Semiconductors,0.0
+cube27_cluster1,Civil engineering,0.0
+cube27_cluster1,Food chemistry,0.0
+cube28_cluster0,Computer technology,0.0
+cube28_cluster0,Semiconductors,0.0
+cube28_cluster0,Civil engineering,0.0
+cube28_cluster0,Food chemistry,0.0
+cube28_cluster1,Computer technology,0.0
+cube28_cluster1,Semiconductors,0.0
+cube28_cluster1,Civil engineering,0.0
+cube28_cluster1,Food chemistry,0.0
+cube29_cluster0,Computer technology,0.0
+cube29_cluster0,Semiconductors,0.0
+cube29_cluster0,Civil engineering,0.0
+cube29_cluster0,Food chemistry,0.0
+cube29_cluster1,Computer technology,0.0
+cube29_cluster1,Semiconductors,0.0
+cube29_cluster1,Civil engineering,0.0
+cube29_cluster1,Food chemistry,0.0
+cube2_cluster0,Computer technology,0.0
+cube2_cluster0,Semiconductors,0.0
+cube2_cluster0,Civil engineering,0.0
+cube2_cluster0,Food chemistry,0.0
+cube2_cluster1,Computer technology,0.0
+cube2_cluster1,Semiconductors,0.0
+cube2_cluster1,Civil engineering,0.0
+cube2_cluster1,Food chemistry,0.0
+cube30_cluster0,Computer technology,0.0
+cube30_cluster0,Semiconductors,0.0
+cube30_cluster0,Civil engineering,0.0
+cube30_cluster0,Food chemistry,0.0
+cube30_cluster1,Computer technology,0.0
+cube30_cluster1,Semiconductors,0.0
+cube30_cluster1,Civil engineering,0.0
+cube30_cluster1,Food chemistry,0.0
+cube31_cluster0,Computer technology,0.0
+cube31_cluster0,Semiconductors,0.0
+cube31_cluster0,Civil engineering,0.0
+cube31_cluster0,Food chemistry,0.0
+cube31_cluster1,Computer technology,0.0
+cube31_cluster1,Semiconductors,0.0
+cube31_cluster1,Civil engineering,0.0
+cube31_cluster1,Food chemistry,0.0
+cube32_cluster0,Computer technology,0.0
+cube32_cluster0,Semiconductors,0.0
+cube32_cluster0,Civil engineering,0.0
+cube32_cluster0,Food chemistry,0.0
+cube32_cluster1,Computer technology,0.0
+cube32_cluster1,Semiconductors,0.0
+cube32_cluster1,Civil engineering,0.0
+cube32_cluster1,Food chemistry,0.0
+cube33_cluster0,Computer technology,0.0
+cube33_cluster0,Semiconductors,0.0
+cube33_cluster0,Civil engineering,0.0
+cube33_cluster0,Food chemistry,0.0
+cube33_cluster1,Computer technology,0.0
+cube33_cluster1,Semiconductors,0.0
+cube33_cluster1,Civil engineering,0.0
+cube33_cluster1,Food chemistry,0.0
+cube34_cluster0,Computer technology,0.0
+cube34_cluster0,Semiconductors,0.0
+cube34_cluster0,Civil engineering,0.0
+cube34_cluster0,Food chemistry,0.0
+cube34_cluster1,Computer technology,0.0
+cube34_cluster1,Semiconductors,0.0
+cube34_cluster1,Civil engineering,0.0
+cube34_cluster1,Food chemistry,0.0
+cube35_cluster0,Computer technology,0.0
+cube35_cluster0,Semiconductors,0.0
+cube35_cluster0,Civil engineering,0.0
+cube35_cluster0,Food chemistry,0.0
+cube35_cluster1,Computer technology,0.0
+cube35_cluster1,Semiconductors,0.0
+cube35_cluster1,Civil engineering,0.0
+cube35_cluster1,Food chemistry,0.0
+cube37_cluster0,Computer technology,0.0
+cube37_cluster0,Semiconductors,0.0
+cube37_cluster0,Civil engineering,0.0
+cube37_cluster0,Food chemistry,0.0
+cube37_cluster1,Computer technology,0.0
+cube37_cluster1,Semiconductors,0.0
+cube37_cluster1,Civil engineering,0.0
+cube37_cluster1,Food chemistry,0.0
+cube38_cluster0,Computer technology,0.0
+cube38_cluster0,Semiconductors,0.0
+cube38_cluster0,Civil engineering,0.0
+cube38_cluster0,Food chemistry,0.0
+cube38_cluster1,Computer technology,0.0
+cube38_cluster1,Semiconductors,0.0
+cube38_cluster1,Civil engineering,0.0
+cube38_cluster1,Food chemistry,0.0
+cube39_cluster0,Computer technology,0.0
+cube39_cluster0,Semiconductors,0.0
+cube39_cluster0,Civil engineering,0.0
+cube39_cluster0,Food chemistry,0.0
+cube39_cluster1,Computer technology,0.0
+cube39_cluster1,Semiconductors,0.0
+cube39_cluster1,Civil engineering,0.0
+cube39_cluster1,Food chemistry,0.0
+cube3_cluster0,Computer technology,0.0
+cube3_cluster0,Semiconductors,0.0
+cube3_cluster0,Civil engineering,0.0
+cube3_cluster0,Food chemistry,0.0
+cube3_cluster1,Computer technology,0.0
+cube3_cluster1,Semiconductors,0.0
+cube3_cluster1,Civil engineering,0.0
+cube3_cluster1,Food chemistry,0.0
+cube40_cluster0,Computer technology,0.0
+cube40_cluster0,Semiconductors,0.0
+cube40_cluster0,Civil engineering,0.0
+cube40_cluster0,Food chemistry,0.0
+cube40_cluster1,Computer technology,0.0
+cube40_cluster1,Semiconductors,0.0
+cube40_cluster1,Civil engineering,0.0
+cube40_cluster1,Food chemistry,0.0
+cube41_cluster0,Computer technology,0.0
+cube41_cluster0,Semiconductors,0.0
+cube41_cluster0,Civil engineering,0.0
+cube41_cluster0,Food chemistry,0.0
+cube41_cluster1,Computer technology,0.0
+cube41_cluster1,Semiconductors,0.0
+cube41_cluster1,Civil engineering,0.0
+cube41_cluster1,Food chemistry,0.0
+cube42_cluster0,Computer technology,0.0
+cube42_cluster0,Semiconductors,0.0
+cube42_cluster0,Civil engineering,0.0
+cube42_cluster0,Food chemistry,0.0
+cube42_cluster1,Computer technology,0.0
+cube42_cluster1,Semiconductors,0.0
+cube42_cluster1,Civil engineering,0.0
+cube42_cluster1,Food chemistry,0.0
+cube43_cluster0,Computer technology,0.0
+cube43_cluster0,Semiconductors,0.0
+cube43_cluster0,Civil engineering,0.0
+cube43_cluster0,Food chemistry,0.0
+cube43_cluster1,Computer technology,0.0
+cube43_cluster1,Semiconductors,0.0
+cube43_cluster1,Civil engineering,0.0
+cube43_cluster1,Food chemistry,0.0
+cube44_cluster0,Computer technology,0.0
+cube44_cluster0,Semiconductors,0.0
+cube44_cluster0,Civil engineering,0.0
+cube44_cluster0,Food chemistry,0.0
+cube44_cluster1,Computer technology,0.0
+cube44_cluster1,Semiconductors,0.0
+cube44_cluster1,Civil engineering,0.0
+cube44_cluster1,Food chemistry,0.0
+cube45_cluster0,Computer technology,0.0
+cube45_cluster0,Semiconductors,0.0
+cube45_cluster0,Civil engineering,0.0
+cube45_cluster0,Food chemistry,0.0
+cube45_cluster1,Computer technology,0.0
+cube45_cluster1,Semiconductors,0.0
+cube45_cluster1,Civil engineering,0.0
+cube45_cluster1,Food chemistry,0.0
+cube46_cluster0,Computer technology,0.0
+cube46_cluster0,Semiconductors,0.0
+cube46_cluster0,Civil engineering,0.0
+cube46_cluster0,Food chemistry,0.0
+cube46_cluster1,Computer technology,0.0
+cube46_cluster1,Semiconductors,0.0
+cube46_cluster1,Civil engineering,0.0
+cube46_cluster1,Food chemistry,0.0
+cube47_cluster0,Computer technology,0.0
+cube47_cluster0,Semiconductors,0.0
+cube47_cluster0,Civil engineering,0.0
+cube47_cluster0,Food chemistry,0.0
+cube47_cluster1,Computer technology,0.0
+cube47_cluster1,Semiconductors,0.0
+cube47_cluster1,Civil engineering,0.0
+cube47_cluster1,Food chemistry,0.0
+cube48_cluster0,Computer technology,0.0
+cube48_cluster0,Semiconductors,0.0
+cube48_cluster0,Civil engineering,0.0
+cube48_cluster0,Food chemistry,0.6401802887021153
+cube48_cluster1,Computer technology,0.0
+cube48_cluster1,Semiconductors,0.0
+cube48_cluster1,Civil engineering,0.0
+cube48_cluster1,Food chemistry,0.0
+cube49_cluster0,Computer technology,0.0
+cube49_cluster0,Semiconductors,0.0
+cube49_cluster0,Civil engineering,0.0
+cube49_cluster0,Food chemistry,0.0
+cube49_cluster1,Computer technology,0.0
+cube49_cluster1,Semiconductors,0.0
+cube49_cluster1,Civil engineering,0.0
+cube49_cluster1,Food chemistry,0.0
+cube4_cluster0,Computer technology,0.0
+cube4_cluster0,Semiconductors,0.0
+cube4_cluster0,Civil engineering,0.0
+cube4_cluster0,Food chemistry,0.0
+cube4_cluster1,Computer technology,0.0
+cube4_cluster1,Semiconductors,0.0
+cube4_cluster1,Civil engineering,0.0
+cube4_cluster1,Food chemistry,0.0
+cube50_cluster0,Computer technology,0.0
+cube50_cluster0,Semiconductors,0.0
+cube50_cluster0,Civil engineering,0.0
+cube50_cluster0,Food chemistry,0.0
+cube50_cluster1,Computer technology,0.0
+cube50_cluster1,Semiconductors,0.0
+cube50_cluster1,Civil engineering,0.0
+cube50_cluster1,Food chemistry,0.0
+cube51_cluster0,Computer technology,0.0
+cube51_cluster0,Semiconductors,0.0
+cube51_cluster0,Civil engineering,0.0
+cube51_cluster0,Food chemistry,0.0
+cube51_cluster1,Computer technology,0.0
+cube51_cluster1,Semiconductors,0.0
+cube51_cluster1,Civil engineering,0.0
+cube51_cluster1,Food chemistry,0.0
+cube52_cluster0,Computer technology,0.0
+cube52_cluster0,Semiconductors,0.0
+cube52_cluster0,Civil engineering,0.0
+cube52_cluster0,Food chemistry,0.0
+cube52_cluster1,Computer technology,0.0
+cube52_cluster1,Semiconductors,0.0
+cube52_cluster1,Civil engineering,0.0
+cube52_cluster1,Food chemistry,0.0
+cube53_cluster0,Computer technology,0.0
+cube53_cluster0,Semiconductors,0.0
+cube53_cluster0,Civil engineering,0.0
+cube53_cluster0,Food chemistry,0.0
+cube53_cluster1,Computer technology,0.0
+cube53_cluster1,Semiconductors,0.0
+cube53_cluster1,Civil engineering,0.0
+cube53_cluster1,Food chemistry,0.0
+cube54_cluster0,Computer technology,0.0
+cube54_cluster0,Semiconductors,0.0
+cube54_cluster0,Civil engineering,0.0
+cube54_cluster0,Food chemistry,0.0
+cube54_cluster1,Computer technology,0.0
+cube54_cluster1,Semiconductors,0.0
+cube54_cluster1,Civil engineering,0.0
+cube54_cluster1,Food chemistry,0.0
+cube55_cluster0,Computer technology,0.0
+cube55_cluster0,Semiconductors,0.0
+cube55_cluster0,Civil engineering,0.0
+cube55_cluster0,Food chemistry,0.0
+cube55_cluster1,Computer technology,0.0
+cube55_cluster1,Semiconductors,0.0
+cube55_cluster1,Civil engineering,0.0
+cube55_cluster1,Food chemistry,0.0
+cube56_cluster0,Computer technology,0.0
+cube56_cluster0,Semiconductors,0.0
+cube56_cluster0,Civil engineering,0.0
+cube56_cluster0,Food chemistry,0.0
+cube56_cluster1,Computer technology,0.0
+cube56_cluster1,Semiconductors,0.0
+cube56_cluster1,Civil engineering,0.0
+cube56_cluster1,Food chemistry,0.0
+cube57_cluster0,Computer technology,0.0
+cube57_cluster0,Semiconductors,0.0
+cube57_cluster0,Civil engineering,0.0
+cube57_cluster0,Food chemistry,0.0
+cube57_cluster1,Computer technology,0.0
+cube57_cluster1,Semiconductors,0.0
+cube57_cluster1,Civil engineering,0.0
+cube57_cluster1,Food chemistry,0.0
+cube58_cluster0,Computer technology,0.0
+cube58_cluster0,Semiconductors,0.0
+cube58_cluster0,Civil engineering,0.0
+cube58_cluster0,Food chemistry,0.0
+cube58_cluster1,Computer technology,0.0
+cube58_cluster1,Semiconductors,0.0
+cube58_cluster1,Civil engineering,0.0
+cube58_cluster1,Food chemistry,0.0
+cube59_cluster0,Computer technology,0.0
+cube59_cluster0,Semiconductors,0.0
+cube59_cluster0,Civil engineering,0.0
+cube59_cluster0,Food chemistry,0.0
+cube59_cluster1,Computer technology,0.0
+cube59_cluster1,Semiconductors,0.0
+cube59_cluster1,Civil engineering,0.0
+cube59_cluster1,Food chemistry,0.0
+cube5_cluster0,Computer technology,0.0
+cube5_cluster0,Semiconductors,0.0
+cube5_cluster0,Civil engineering,0.0
+cube5_cluster0,Food chemistry,0.0
+cube5_cluster1,Computer technology,0.0
+cube5_cluster1,Semiconductors,0.0
+cube5_cluster1,Civil engineering,0.0
+cube5_cluster1,Food chemistry,0.0
+cube60_cluster0,Computer technology,0.0
+cube60_cluster0,Semiconductors,0.0
+cube60_cluster0,Civil engineering,0.0
+cube60_cluster0,Food chemistry,0.0
+cube60_cluster1,Computer technology,0.0
+cube60_cluster1,Semiconductors,0.0
+cube60_cluster1,Civil engineering,0.0
+cube60_cluster1,Food chemistry,0.0
+cube61_cluster0,Computer technology,0.0
+cube61_cluster0,Semiconductors,0.0
+cube61_cluster0,Civil engineering,0.0
+cube61_cluster0,Food chemistry,0.6178679205907467
+cube61_cluster1,Computer technology,0.0
+cube61_cluster1,Semiconductors,0.0
+cube61_cluster1,Civil engineering,0.0
+cube61_cluster1,Food chemistry,0.0
+cube62_cluster0,Computer technology,0.0
+cube62_cluster0,Semiconductors,0.0
+cube62_cluster0,Civil engineering,0.0
+cube62_cluster0,Food chemistry,0.477197045147503
+cube62_cluster1,Computer technology,0.0
+cube62_cluster1,Semiconductors,0.0
+cube62_cluster1,Civil engineering,0.0
+cube62_cluster1,Food chemistry,0.0
+cube63_cluster0,Computer technology,0.0
+cube63_cluster0,Semiconductors,0.0
+cube63_cluster0,Civil engineering,0.0
+cube63_cluster0,Food chemistry,0.0
+cube63_cluster1,Computer technology,0.0
+cube63_cluster1,Semiconductors,0.0
+cube63_cluster1,Civil engineering,0.0
+cube63_cluster1,Food chemistry,0.0
+cube64_cluster0,Computer technology,0.0
+cube64_cluster0,Semiconductors,0.0
+cube64_cluster0,Civil engineering,0.0
+cube64_cluster0,Food chemistry,0.0
+cube64_cluster1,Computer technology,0.0
+cube64_cluster1,Semiconductors,0.0
+cube64_cluster1,Civil engineering,0.0
+cube64_cluster1,Food chemistry,0.0
+cube65_cluster0,Computer technology,0.0
+cube65_cluster0,Semiconductors,0.0
+cube65_cluster0,Civil engineering,0.0
+cube65_cluster0,Food chemistry,0.0
+cube65_cluster1,Computer technology,0.0
+cube65_cluster1,Semiconductors,0.0
+cube65_cluster1,Civil engineering,0.0
+cube65_cluster1,Food chemistry,0.0
+cube66_cluster0,Computer technology,0.0
+cube66_cluster0,Semiconductors,0.0
+cube66_cluster0,Civil engineering,0.0
+cube66_cluster0,Food chemistry,0.0
+cube66_cluster1,Computer technology,0.0
+cube66_cluster1,Semiconductors,0.0
+cube66_cluster1,Civil engineering,0.0
+cube66_cluster1,Food chemistry,0.0
+cube67_cluster0,Computer technology,0.0
+cube67_cluster0,Semiconductors,0.0
+cube67_cluster0,Civil engineering,0.0
+cube67_cluster0,Food chemistry,0.0
+cube67_cluster1,Computer technology,0.0
+cube67_cluster1,Semiconductors,0.0
+cube67_cluster1,Civil engineering,0.0
+cube67_cluster1,Food chemistry,0.0
+cube68_cluster0,Computer technology,0.0
+cube68_cluster0,Semiconductors,0.0
+cube68_cluster0,Civil engineering,0.0
+cube68_cluster0,Food chemistry,0.0
+cube68_cluster1,Computer technology,0.0
+cube68_cluster1,Semiconductors,0.0
+cube68_cluster1,Civil engineering,0.0
+cube68_cluster1,Food chemistry,0.0
+cube69_cluster0,Computer technology,0.0
+cube69_cluster0,Semiconductors,0.0
+cube69_cluster0,Civil engineering,0.0
+cube69_cluster0,Food chemistry,0.0
+cube69_cluster1,Computer technology,0.0
+cube69_cluster1,Semiconductors,0.0
+cube69_cluster1,Civil engineering,0.0
+cube69_cluster1,Food chemistry,0.0
+cube6_cluster0,Computer technology,0.0
+cube6_cluster0,Semiconductors,0.0
+cube6_cluster0,Civil engineering,0.0
+cube6_cluster0,Food chemistry,0.0
+cube6_cluster1,Computer technology,0.0
+cube6_cluster1,Semiconductors,0.0
+cube6_cluster1,Civil engineering,0.0
+cube6_cluster1,Food chemistry,0.0
+cube70_cluster0,Computer technology,0.0
+cube70_cluster0,Semiconductors,0.0
+cube70_cluster0,Civil engineering,0.0
+cube70_cluster0,Food chemistry,0.0
+cube70_cluster1,Computer technology,0.0
+cube70_cluster1,Semiconductors,0.0
+cube70_cluster1,Civil engineering,0.0
+cube70_cluster1,Food chemistry,0.0
+cube71_cluster0,Computer technology,0.0
+cube71_cluster0,Semiconductors,0.0
+cube71_cluster0,Civil engineering,0.0
+cube71_cluster0,Food chemistry,0.0
+cube71_cluster1,Computer technology,0.0
+cube71_cluster1,Semiconductors,0.0
+cube71_cluster1,Civil engineering,0.0
+cube71_cluster1,Food chemistry,0.0
+cube72_cluster0,Computer technology,0.0
+cube72_cluster0,Semiconductors,0.0
+cube72_cluster0,Civil engineering,0.0
+cube72_cluster0,Food chemistry,0.0
+cube72_cluster1,Computer technology,0.0
+cube72_cluster1,Semiconductors,0.0
+cube72_cluster1,Civil engineering,0.0
+cube72_cluster1,Food chemistry,0.0
+cube73_cluster0,Computer technology,0.0
+cube73_cluster0,Semiconductors,0.0
+cube73_cluster0,Civil engineering,0.0
+cube73_cluster0,Food chemistry,0.0
+cube73_cluster1,Computer technology,0.0
+cube73_cluster1,Semiconductors,0.0
+cube73_cluster1,Civil engineering,0.0
+cube73_cluster1,Food chemistry,0.0
+cube75_cluster0,Computer technology,0.0
+cube75_cluster0,Semiconductors,0.0
+cube75_cluster0,Civil engineering,0.0
+cube75_cluster0,Food chemistry,0.8408379188253393
+cube75_cluster1,Computer technology,0.0
+cube75_cluster1,Semiconductors,0.0
+cube75_cluster1,Civil engineering,0.0
+cube75_cluster1,Food chemistry,0.5028066830360568
+cube76_cluster0,Computer technology,0.0
+cube76_cluster0,Semiconductors,0.0
+cube76_cluster0,Civil engineering,0.0
+cube76_cluster0,Food chemistry,0.6818205092108963
+cube76_cluster1,Computer technology,0.0
+cube76_cluster1,Semiconductors,0.0
+cube76_cluster1,Civil engineering,0.0
+cube76_cluster1,Food chemistry,0.0
+cube77_cluster0,Computer technology,0.0
+cube77_cluster0,Semiconductors,0.0
+cube77_cluster0,Civil engineering,0.0
+cube77_cluster0,Food chemistry,0.5075528093454119
+cube77_cluster1,Computer technology,0.0
+cube77_cluster1,Semiconductors,0.0
+cube77_cluster1,Civil engineering,0.0
+cube77_cluster1,Food chemistry,0.0
+cube78_cluster0,Computer technology,0.0
+cube78_cluster0,Semiconductors,0.0
+cube78_cluster0,Civil engineering,0.0
+cube78_cluster0,Food chemistry,0.0
+cube78_cluster1,Computer technology,0.0
+cube78_cluster1,Semiconductors,0.0
+cube78_cluster1,Civil engineering,0.0
+cube78_cluster1,Food chemistry,0.0
+cube79_cluster0,Computer technology,0.0
+cube79_cluster0,Semiconductors,0.0
+cube79_cluster0,Civil engineering,0.0
+cube79_cluster0,Food chemistry,0.0
+cube79_cluster1,Computer technology,0.0
+cube79_cluster1,Semiconductors,0.0
+cube79_cluster1,Civil engineering,0.0
+cube79_cluster1,Food chemistry,0.0
+cube7_cluster0,Computer technology,0.0
+cube7_cluster0,Semiconductors,0.0
+cube7_cluster0,Civil engineering,0.0
+cube7_cluster0,Food chemistry,0.0
+cube7_cluster1,Computer technology,0.0
+cube7_cluster1,Semiconductors,0.0
+cube7_cluster1,Civil engineering,0.0
+cube7_cluster1,Food chemistry,0.0
+cube80_cluster0,Computer technology,0.0
+cube80_cluster0,Semiconductors,0.0
+cube80_cluster0,Civil engineering,0.0
+cube80_cluster0,Food chemistry,0.0
+cube80_cluster1,Computer technology,0.0
+cube80_cluster1,Semiconductors,0.0
+cube80_cluster1,Civil engineering,0.0
+cube80_cluster1,Food chemistry,0.0
+cube81_cluster0,Computer technology,0.0
+cube81_cluster0,Semiconductors,0.0
+cube81_cluster0,Civil engineering,0.0
+cube81_cluster0,Food chemistry,0.0
+cube81_cluster1,Computer technology,0.0
+cube81_cluster1,Semiconductors,0.0
+cube81_cluster1,Civil engineering,0.0
+cube81_cluster1,Food chemistry,0.0
+cube82_cluster0,Computer technology,0.0
+cube82_cluster0,Semiconductors,0.0
+cube82_cluster0,Civil engineering,0.0
+cube82_cluster0,Food chemistry,0.0
+cube82_cluster1,Computer technology,0.0
+cube82_cluster1,Semiconductors,0.0
+cube82_cluster1,Civil engineering,0.0
+cube82_cluster1,Food chemistry,0.0
+cube83_cluster0,Computer technology,0.0
+cube83_cluster0,Semiconductors,0.0
+cube83_cluster0,Civil engineering,0.0
+cube83_cluster0,Food chemistry,0.0
+cube83_cluster1,Computer technology,0.0
+cube83_cluster1,Semiconductors,0.0
+cube83_cluster1,Civil engineering,0.0
+cube83_cluster1,Food chemistry,0.0
+cube84_cluster0,Computer technology,0.0
+cube84_cluster0,Semiconductors,0.0
+cube84_cluster0,Civil engineering,0.0
+cube84_cluster0,Food chemistry,0.0
+cube84_cluster1,Computer technology,0.0
+cube84_cluster1,Semiconductors,0.0
+cube84_cluster1,Civil engineering,0.0
+cube84_cluster1,Food chemistry,0.0
+cube85_cluster0,Computer technology,0.0
+cube85_cluster0,Semiconductors,0.0
+cube85_cluster0,Civil engineering,0.0
+cube85_cluster0,Food chemistry,0.0
+cube85_cluster1,Computer technology,0.0
+cube85_cluster1,Semiconductors,0.0
+cube85_cluster1,Civil engineering,0.0
+cube85_cluster1,Food chemistry,0.0
+cube86_cluster0,Computer technology,0.0
+cube86_cluster0,Semiconductors,0.0
+cube86_cluster0,Civil engineering,0.0
+cube86_cluster0,Food chemistry,0.0
+cube86_cluster1,Computer technology,0.0
+cube86_cluster1,Semiconductors,0.0
+cube86_cluster1,Civil engineering,0.0
+cube86_cluster1,Food chemistry,0.0
+cube87_cluster0,Computer technology,0.0
+cube87_cluster0,Semiconductors,0.0
+cube87_cluster0,Civil engineering,0.0
+cube87_cluster0,Food chemistry,0.0
+cube87_cluster1,Computer technology,0.0
+cube87_cluster1,Semiconductors,0.0
+cube87_cluster1,Civil engineering,0.0
+cube87_cluster1,Food chemistry,0.0
+cube88_cluster0,Computer technology,0.0
+cube88_cluster0,Semiconductors,0.0
+cube88_cluster0,Civil engineering,0.0
+cube88_cluster0,Food chemistry,0.0
+cube88_cluster1,Computer technology,0.0
+cube88_cluster1,Semiconductors,0.0
+cube88_cluster1,Civil engineering,0.0
+cube88_cluster1,Food chemistry,0.0
+cube89_cluster0,Computer technology,0.0
+cube89_cluster0,Semiconductors,0.0
+cube89_cluster0,Civil engineering,0.0
+cube89_cluster0,Food chemistry,0.0
+cube89_cluster1,Computer technology,0.0
+cube89_cluster1,Semiconductors,0.0
+cube89_cluster1,Civil engineering,0.0
+cube89_cluster1,Food chemistry,0.0
+cube8_cluster0,Computer technology,0.0
+cube8_cluster0,Semiconductors,0.0
+cube8_cluster0,Civil engineering,0.0
+cube8_cluster0,Food chemistry,0.0
+cube8_cluster1,Computer technology,0.0
+cube8_cluster1,Semiconductors,0.0
+cube8_cluster1,Civil engineering,0.0
+cube8_cluster1,Food chemistry,0.0
+cube90_cluster0,Computer technology,0.0
+cube90_cluster0,Semiconductors,0.0
+cube90_cluster0,Civil engineering,0.0
+cube90_cluster0,Food chemistry,1.0
+cube90_cluster1,Computer technology,0.0
+cube90_cluster1,Semiconductors,0.0
+cube90_cluster1,Civil engineering,0.0
+cube90_cluster1,Food chemistry,0.5460117175307942
+cube91_cluster0,Computer technology,0.0
+cube91_cluster0,Semiconductors,0.0
+cube91_cluster0,Civil engineering,0.0
+cube91_cluster0,Food chemistry,0.9998553284397824
+cube91_cluster1,Computer technology,0.0
+cube91_cluster1,Semiconductors,0.0
+cube91_cluster1,Civil engineering,0.0
+cube91_cluster1,Food chemistry,0.5591793260379156
+cube92_cluster0,Computer technology,0.0
+cube92_cluster0,Semiconductors,0.0
+cube92_cluster0,Civil engineering,0.0
+cube92_cluster0,Food chemistry,1.0
+cube92_cluster1,Computer technology,0.0
+cube92_cluster1,Semiconductors,0.0
+cube92_cluster1,Civil engineering,0.0
+cube92_cluster1,Food chemistry,1.0
+cube93_cluster0,Computer technology,0.0
+cube93_cluster0,Semiconductors,0.0
+cube93_cluster0,Civil engineering,0.0
+cube93_cluster0,Food chemistry,1.0
+cube93_cluster1,Computer technology,0.0
+cube93_cluster1,Semiconductors,0.0
+cube93_cluster1,Civil engineering,0.0
+cube93_cluster1,Food chemistry,0.0
+cube94_cluster0,Computer technology,0.0
+cube94_cluster0,Semiconductors,0.0
+cube94_cluster0,Civil engineering,0.0
+cube94_cluster0,Food chemistry,0.5175391055291346
+cube94_cluster1,Computer technology,0.0
+cube94_cluster1,Semiconductors,0.0
+cube94_cluster1,Civil engineering,0.0
+cube94_cluster1,Food chemistry,0.0
+cube95_cluster0,Computer technology,0.0
+cube95_cluster0,Semiconductors,0.0
+cube95_cluster0,Civil engineering,0.0
+cube95_cluster0,Food chemistry,0.5398514736405031
+cube95_cluster1,Computer technology,0.0
+cube95_cluster1,Semiconductors,0.0
+cube95_cluster1,Civil engineering,0.0
+cube95_cluster1,Food chemistry,0.8995265133781704
+cube96_cluster0,Computer technology,0.0
+cube96_cluster0,Semiconductors,0.0
+cube96_cluster0,Civil engineering,0.0
+cube96_cluster0,Food chemistry,0.5814916941492843
+cube96_cluster1,Computer technology,0.0
+cube96_cluster1,Semiconductors,0.0
+cube96_cluster1,Civil engineering,0.0
+cube96_cluster1,Food chemistry,1.0
+cube97_cluster0,Computer technology,0.0
+cube97_cluster0,Semiconductors,0.0
+cube97_cluster0,Civil engineering,0.0
+cube97_cluster0,Food chemistry,0.0
+cube97_cluster1,Computer technology,0.0
+cube97_cluster1,Semiconductors,0.0
+cube97_cluster1,Civil engineering,0.0
+cube97_cluster1,Food chemistry,0.0
+cube98_cluster0,Computer technology,0.0
+cube98_cluster0,Semiconductors,0.0
+cube98_cluster0,Civil engineering,0.0
+cube98_cluster0,Food chemistry,0.0
+cube98_cluster1,Computer technology,0.0
+cube98_cluster1,Semiconductors,0.0
+cube98_cluster1,Civil engineering,0.0
+cube98_cluster1,Food chemistry,0.0
+cube99_cluster0,Computer technology,0.0
+cube99_cluster0,Semiconductors,0.0
+cube99_cluster0,Civil engineering,0.0
+cube99_cluster0,Food chemistry,0.0
+cube99_cluster1,Computer technology,0.0
+cube99_cluster1,Semiconductors,0.0
+cube99_cluster1,Civil engineering,0.0
+cube99_cluster1,Food chemistry,0.0
+cube9_cluster0,Computer technology,0.0
+cube9_cluster0,Semiconductors,0.0
+cube9_cluster0,Civil engineering,0.0
+cube9_cluster0,Food chemistry,0.0
+cube9_cluster1,Computer technology,0.0
+cube9_cluster1,Semiconductors,0.0
+cube9_cluster1,Civil engineering,0.0
+cube9_cluster1,Food chemistry,0.0

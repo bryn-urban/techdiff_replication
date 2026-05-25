@@ -1,0 +1,251 @@
+city,city_code,quadrant,diff_trend,diff_trend_label
+Dalian,210200,High Shift Low Diff,increasing,Increasing
+Wuxi,320200,High Shift High Diff,increasing,Increasing
+Zhenjiang,321100,High Shift Low Diff,increasing,Increasing
+Dongguan,441900,High Shift High Diff,increasing,Increasing
+Tianjin,120000,High Shift High Diff,increasing,Increasing
+Shenyang,210100,High Shift High Diff,increasing,Increasing
+Hefei,340100,High Shift High Diff,no trend,V-shaped
+Chongqing,500000,High Shift High Diff,increasing,Increasing
+Jiaxing,330400,High Shift Low Diff,no trend,V-shaped
+Foshan,440600,High Shift Low Diff,increasing,Increasing
+Luoyang,410300,High Shift Low Diff,no trend,V-shaped
+Xuzhou,320300,High Shift Low Diff,increasing,Increasing
+Nantong,320600,High Shift High Diff,increasing,Increasing
+Zhengzhou,410100,High Shift Low Diff,no trend,V-shaped
+Yangzhou,321000,High Shift Low Diff,no trend,V-shaped
+Zibo,370300,High Shift Low Diff,no trend,V-shaped
+Qingdao,370200,High Shift High Diff,increasing,Increasing
+Ningbo,330200,High Shift High Diff,increasing,Increasing
+Changzhou,320400,High Shift Low Diff,increasing,Increasing
+Xian,610100,High Shift High Diff,no trend,V-shaped
+Taizhou,321200,High Shift Low Diff,no trend,V-shaped
+Weifang,370700,High Shift Low Diff,no trend,V-shaped
+Guiyang,520100,High Shift Low Diff,no trend,V-shaped
+Jiangmen,440700,High Shift Low Diff,no trend,V-shaped
+Liuzhou,450200,High Shift Low Diff,no trend,V-shaped
+Huaian,320800,High Shift Low Diff,decreasing,Decreasing
+Wenzhou,330300,High Shift Low Diff,no trend,V-shaped
+Suzhou,320500,High Shift High Diff,increasing,Increasing
+Yichang,420500,High Shift Low Diff,decreasing,Decreasing
+Zhongshan,442000,High Shift Low Diff,no trend,V-shaped
+Lianyungang,320700,High Shift Low Diff,decreasing,Decreasing
+Yancheng,320900,High Shift Low Diff,no trend,V-shaped
+Jinhua,330700,High Shift Low Diff,no trend,V-shaped
+Wuhu,340200,High Shift Low Diff,no trend,V-shaped
+Anqing,340800,High Shift High Diff,no trend,V-shaped
+Guangan,511600,High Shift High Diff,no trend,V-shaped
+Haerbin,230100,High Shift High Diff,increasing,Increasing
+Yantai,370600,High Shift Low Diff,no trend,V-shaped
+Shaoxing,330600,Low Shift Low Diff,no trend,V-shaped
+Nanjing,320100,Low Shift High Diff,no trend,V-shaped
+Quanzhou,350500,Low Shift Low Diff,no trend,V-shaped
+Chengdu,510100,Low Shift High Diff,increasing,Increasing
+Beijing,110000,Low Shift High Diff,increasing,Increasing
+Jinan,370100,Low Shift High Diff,increasing,Increasing
+Bengbu,340300,Low Shift Low Diff,decreasing,Decreasing
+Huzhou,330500,Low Shift High Diff,no trend,V-shaped
+Taizhou,331000,Low Shift Low Diff,no trend,V-shaped
+Wuhan,420100,Low Shift High Diff,no trend,V-shaped
+Jingmen,420800,Low Shift Low Diff,decreasing,Decreasing
+Fuzhou,350100,Low Shift High Diff,no trend,V-shaped
+Guilin,450300,Low Shift Low Diff,no trend,V-shaped
+Shijiazhuang,130100,Low Shift Low Diff,no trend,V-shaped
+Rizhao,371100,Low Shift Low Diff,decreasing,Decreasing
+Changsha,430100,Low Shift High Diff,increasing,Increasing
+Guangzhou,440100,Low Shift High Diff,increasing,Increasing
+Nanning,450100,Low Shift Low Diff,no trend,V-shaped
+Baoding,130600,Low Shift Low Diff,no trend,V-shaped
+Anshan,210300,Low Shift Low Diff,decreasing,Decreasing
+Huangshi,420200,Low Shift Low Diff,decreasing,Decreasing
+Shiyan,420300,Low Shift Low Diff,decreasing,Decreasing
+Huainan,340400,Low Shift Low Diff,decreasing,Decreasing
+Hangzhou,330100,Low Shift High Diff,increasing,Increasing
+Kunming,530100,Low Shift Low Diff,no trend,V-shaped
+Shanghai,310000,Low Shift High Diff,increasing,Increasing
+Nanchang,360100,Low Shift Low Diff,no trend,V-shaped
+Taian,370900,Low Shift Low Diff,no trend,V-shaped
+Mianyang,510700,Low Shift High Diff,no trend,V-shaped
+Huizhou,441300,Low Shift High Diff,no trend,V-shaped
+Hengyang,430400,Low Shift Low Diff,decreasing,Decreasing
+Quzhou,330800,Low Shift Low Diff,decreasing,Decreasing
+Xiamen,350200,Low Shift Low Diff,no trend,V-shaped
+Xuchuang,411000,Low Shift Low Diff,no trend,V-shaped
+Longyan,350800,Low Shift Low Diff,decreasing,Decreasing
+Maanshan,340500,Low Shift Low Diff,decreasing,Decreasing
+Deyang,510600,Low Shift Low Diff,decreasing,Decreasing
+Qinhuangdao,130300,Low Shift Low Diff,decreasing,Decreasing
+Shantou,440500,Low Shift Low Diff,no trend,V-shaped
+Fuyang,341200,Low Shift High Diff,no trend,V-shaped
+Suqian,321300,Low Shift Low Diff,decreasing,Decreasing
+Xiaogan,420900,Low Shift Low Diff,decreasing,Decreasing
+Zhaoqing,441200,Low Shift Low Diff,decreasing,Decreasing
+Beihai,450500,Low Shift Low Diff,decreasing,Decreasing
+Chuzhou,341100,Low Shift Low Diff,no trend,V-shaped
+Jining,370800,Low Shift Low Diff,decreasing,Decreasing
+Xiangyang,420600,Low Shift Low Diff,no trend,V-shaped
+Xiangtan,430300,Low Shift Low Diff,decreasing,Decreasing
+Weihai,371000,Low Shift Low Diff,no trend,V-shaped
+Xinxiang,410700,Low Shift Low Diff,no trend,V-shaped
+Liaoyang,211000,Low Shift Low Diff,no trend,V-shaped
+Yingkou,210800,Low Shift Low Diff,no trend,V-shaped
+Haikou,460100,Low Shift Low Diff,decreasing,Decreasing
+Zhuhai,440400,Low Shift High Diff,no trend,V-shaped
+Changzhi,140400,Low Shift Low Diff,decreasing,Decreasing
+Dongying,370500,Low Shift Low Diff,decreasing,Decreasing
+Changchun,220100,Low Shift High Diff,no trend,V-shaped
+Liuan,341500,Low Shift Low Diff,no trend,V-shaped
+Taiyuan,140100,Low Shift Low Diff,no trend,V-shaped
+Baoji,610300,Low Shift Low Diff,decreasing,Decreasing
+Ezhou,420700,Low Shift High Diff,no trend,V-shaped
+Linyi,371300,Low Shift Low Diff,decreasing,Decreasing
+Xianyang,610400,Low Shift Low Diff,decreasing,Decreasing
+Xuancheng,341800,Low Shift High Diff,no trend,V-shaped
+Hanzhong,610700,Low Shift Low Diff,decreasing,Decreasing
+Handan,130400,Low Shift Low Diff,decreasing,Decreasing
+Binzhou,371600,Low Shift Low Diff,decreasing,Decreasing
+Yongzhou,431100,Low Shift Low Diff,no trend,V-shaped
+Suizhou,421300,Low Shift Low Diff,no trend,V-shaped
+Jingzhou,421000,Low Shift Low Diff,decreasing,Decreasing
+Leshan,511100,Low Shift Low Diff,decreasing,Decreasing
+Yichun,360900,Low Shift Low Diff,decreasing,Decreasing
+Zhuzhou,430200,Low Shift Low Diff,no trend,V-shaped
+Liaocheng,371500,Low Shift Low Diff,decreasing,Decreasing
+Wuzhou,450400,Low Shift Low Diff,decreasing,Decreasing
+Lishui,331100,Low Shift Low Diff,decreasing,Decreasing
+Suzhou,341300,Low Shift Low Diff,decreasing,Decreasing
+Nanyang,411300,Low Shift Low Diff,decreasing,Decreasing
+Chaozhou,445100,Low Shift High Diff,no trend,V-shaped
+Huludao,211400,Low Shift Low Diff,decreasing,Decreasing
+Xinyang,411500,Low Shift Low Diff,decreasing,Decreasing
+Chizhou,341700,Low Shift Low Diff,decreasing,Decreasing
+Zaozhuang,370400,Low Shift Low Diff,decreasing,Decreasing
+Zunyi,520300,Low Shift Low Diff,decreasing,Decreasing
+Lanzhou,620100,Low Shift Low Diff,no trend,V-shaped
+Bozhou,341600,Low Shift Low Diff,no trend,V-shaped
+Jiaozuo,410800,Low Shift Low Diff,decreasing,Decreasing
+Tongling,340700,Low Shift Low Diff,decreasing,Decreasing
+Heze,371700,Low Shift Low Diff,decreasing,Decreasing
+Tangshan,130200,Low Shift Low Diff,no trend,V-shaped
+Huaibei,340600,Low Shift Low Diff,no trend,V-shaped
+Ganzhou,360700,Low Shift Low Diff,decreasing,Decreasing
+Nanchong,511300,Low Shift Low Diff,no trend,V-shaped
+Jieyang,445200,Low Shift Low Diff,decreasing,Decreasing
+Jinzhong,140700,Low Shift Low Diff,decreasing,Decreasing
+Yulin,450900,Low Shift Low Diff,decreasing,Decreasing
+Pingxiang,360300,Low Shift Low Diff,decreasing,Decreasing
+Neijiang,511000,Low Shift Low Diff,decreasing,Decreasing
+Baotou,150200,Low Shift Low Diff,decreasing,Decreasing
+Anshun,520400,Low Shift Low Diff,no trend,V-shaped
+Pingdingshan,410400,Low Shift Low Diff,decreasing,Decreasing
+Fangchenggang,450600,Low Shift Low Diff,no trend,V-shaped
+Yinchuan,640100,Low Shift Low Diff,decreasing,Decreasing
+Dezhou,371400,Low Shift Low Diff,decreasing,Decreasing
+Hengshui,131100,Low Shift Low Diff,decreasing,Decreasing
+Zhanjiang,440800,Low Shift Low Diff,decreasing,Decreasing
+Panzhihua,510400,Low Shift Low Diff,decreasing,Decreasing
+Shanwei,441500,Low Shift High Diff,no trend,V-shaped
+Yulin,610800,Low Shift Low Diff,decreasing,Decreasing
+Puyang,410900,Low Shift Low Diff,no trend,V-shaped
+Tianshui,620500,Low Shift Low Diff,decreasing,Decreasing
+Loudi,431300,Low Shift Low Diff,decreasing,Decreasing
+Shangqiu,411400,Low Shift Low Diff,decreasing,Decreasing
+Xinzhou,140900,Low Shift Low Diff,decreasing,Decreasing
+Meizhou,441400,Low Shift Low Diff,decreasing,Decreasing
+Yichun,230700,Low Shift High Diff,increasing,Increasing
+Chaoyang,211300,Low Shift Low Diff,decreasing,Decreasing
+Zhoukou,411600,Low Shift Low Diff,decreasing,Decreasing
+Shuozhou,140600,Low Shift Low Diff,no trend,V-shaped
+Maoming,440900,Low Shift Low Diff,decreasing,Decreasing
+Huanggang,421100,Low Shift Low Diff,decreasing,Decreasing
+Wulumuqi,650100,Low Shift Low Diff,decreasing,Decreasing
+Dandong,210600,Low Shift Low Diff,no trend,V-shaped
+Guigang,450800,Low Shift Low Diff,no trend,V-shaped
+Linfen,141000,Low Shift Low Diff,no trend,V-shaped
+Sanming,350400,Low Shift Low Diff,decreasing,Decreasing
+Nanping,350700,Low Shift Low Diff,decreasing,Decreasing
+Changde,430700,Low Shift Low Diff,decreasing,Decreasing
+Zhangzhou,350600,Low Shift Low Diff,decreasing,Decreasing
+Zhoushan,330900,Low Shift Low Diff,decreasing,Decreasing
+Huhehaote,150100,Low Shift Low Diff,decreasing,Decreasing
+Luzhou,510500,Low Shift Low Diff,decreasing,Decreasing
+Xingtai,130500,Low Shift Low Diff,decreasing,Decreasing
+Qingyuan,441800,Low Shift Low Diff,decreasing,Decreasing
+Chifeng,150400,Low Shift Low Diff,decreasing,Decreasing
+Benxi,210500,Low Shift Low Diff,decreasing,Decreasing
+Zhangjiakou,130700,Low Shift Low Diff,decreasing,Decreasing
+Hebi,410600,Low Shift Low Diff,decreasing,Decreasing
+Baiyin,620400,Low Shift Low Diff,decreasing,Decreasing
+Heyuan,441600,Low Shift Low Diff,decreasing,Decreasing
+Tonghua,220500,Low Shift Low Diff,decreasing,Decreasing
+Mudanjiang,231000,Low Shift Low Diff,decreasing,Decreasing
+Yangquan,140300,Low Shift Low Diff,no trend,V-shaped
+Shenzhen,440300,Low Shift High Diff,increasing,Increasing
+Chenzhou,431000,Low Shift Low Diff,decreasing,Decreasing
+Meishan,511400,Low Shift Low Diff,decreasing,Decreasing
+Suining,510900,Low Shift Low Diff,decreasing,Decreasing
+Yibin,511500,Low Shift Low Diff,decreasing,Decreasing
+Ningde,350900,Low Shift Low Diff,decreasing,Decreasing
+Xianning,421200,Low Shift Low Diff,decreasing,Decreasing
+Yiyang,430900,Low Shift Low Diff,decreasing,Decreasing
+Shaoguan,440200,Low Shift Low Diff,decreasing,Decreasing
+Qinzhou,450700,Low Shift Low Diff,decreasing,Decreasing
+Langfang,131000,Low Shift Low Diff,decreasing,Decreasing
+Daqing,230600,Low Shift Low Diff,decreasing,Decreasing
+Jinzhou,210700,Low Shift Low Diff,decreasing,Decreasing
+Guangyuan,510800,Low Shift Low Diff,no trend,V-shaped
+Bazhong,511900,Low Shift High Diff,no trend,V-shaped
+Ziyang,512000,Low Shift Low Diff,no trend,V-shaped
+Huaihua,431200,Low Shift Low Diff,no trend,V-shaped
+Shizuishan,640200,Low Shift Low Diff,decreasing,Decreasing
+Shaoyang,430500,Low Shift Low Diff,no trend,V-shaped
+Yueyang,430600,Low Shift Low Diff,decreasing,Decreasing
+Cangzhou,130900,Low Shift Low Diff,decreasing,Decreasing
+Fuzhou,361000,Low Shift Low Diff,decreasing,Decreasing
+Anyang,410500,Low Shift Low Diff,decreasing,Decreasing
+Yuncheng,140800,Low Shift Low Diff,decreasing,Decreasing
+Shangrao,361100,Low Shift Low Diff,decreasing,Decreasing
+Kaifeng,410200,Low Shift Low Diff,decreasing,Decreasing
+Zigong,510300,Low Shift Low Diff,decreasing,Decreasing
+Jiujiang,360400,Low Shift Low Diff,decreasing,Decreasing
+Jian,360800,Low Shift Low Diff,decreasing,Decreasing
+Zhumadian,411700,Low Shift Low Diff,no trend,V-shaped
+Qiqihaer,230200,Low Shift Low Diff,decreasing,Decreasing
+Yunfu,445300,Low Shift Low Diff,decreasing,Decreasing
+Yingtan,360600,Low Shift Low Diff,decreasing,Decreasing
+Chengde,130800,Low Shift Low Diff,decreasing,Decreasing
+Yuxi,530400,Low Shift Low Diff,no trend,V-shaped
+Qujing,530300,Low Shift Low Diff,decreasing,Decreasing
+Putian,350300,Low Shift Low Diff,decreasing,Decreasing
+Zhangjiajie,430800,Low Shift Low Diff,decreasing,Decreasing
+Xinyu,360500,Low Shift Low Diff,decreasing,Decreasing
+Yangjiang,441700,Low Shift Low Diff,decreasing,Decreasing
+Wuzhong,640300,Low Shift Low Diff,no trend,V-shaped
+Siping,220300,Low Shift Low Diff,decreasing,Decreasing
+Jingdezhen,360200,Low Shift Low Diff,decreasing,Decreasing
+Jincheng,140500,Low Shift Low Diff,decreasing,Decreasing
+Liupanshui,520200,Low Shift Low Diff,decreasing,Decreasing
+Tieling,211200,Low Shift Low Diff,no trend,V-shaped
+Datong,140200,Low Shift Low Diff,decreasing,Decreasing
+Jiamusi,230800,Low Shift Low Diff,decreasing,Decreasing
+Weinan,610500,Low Shift Low Diff,decreasing,Decreasing
+Huangshan,341000,Low Shift Low Diff,decreasing,Decreasing
+Ankang,610900,Low Shift Low Diff,decreasing,Decreasing
+Luohe,411100,Low Shift Low Diff,decreasing,Decreasing
+Dazhou,511700,Low Shift Low Diff,decreasing,Decreasing
+Yanan,610600,Low Shift Low Diff,decreasing,Decreasing
+Yaan,511800,Low Shift Low Diff,decreasing,Decreasing
+Fushun,210400,Low Shift Low Diff,decreasing,Decreasing
+Fuxin,210900,Low Shift Low Diff,decreasing,Decreasing
+Panjin,211100,Low Shift Low Diff,decreasing,Decreasing
+Xining,630100,Low Shift Low Diff,decreasing,Decreasing
+Jilin,220200,Low Shift Low Diff,decreasing,Decreasing
+Jinchang,620300,Low Shift Low Diff,decreasing,Decreasing
+Heihe,231100,Low Shift High Diff,no trend,V-shaped
+Sanmenxia,411200,Low Shift Low Diff,decreasing,Decreasing
+Tongliao,150500,Low Shift Low Diff,decreasing,Decreasing
+Jixi,230300,Low Shift Low Diff,decreasing,Decreasing
+Suihua,231200,Low Shift Low Diff,decreasing,Decreasing
+Shuangyashan,230500,Low Shift Low Diff,no trend,V-shaped
+Kelamayi,650200,Low Shift Low Diff,decreasing,Decreasing
+Jiayuguan,620200,Low Shift Low Diff,no trend,V-shaped

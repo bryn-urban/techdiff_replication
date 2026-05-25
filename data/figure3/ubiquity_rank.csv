@@ -1,0 +1,36 @@
+tech_field,total_sum,is_selected_tech
+Telecommunications,33.391017531683524,FALSE
+Audio-visual technology,34.20448785982858,FALSE
+Digital communication,34.40493822148407,FALSE
+Computer technology,34.71828734452621,TRUE
+Semiconductors,39.8407891121731,TRUE
+Optics,41.07044236978092,FALSE
+IT methods for management,46.11903095223376,FALSE
+Micro-structural and nano-technology,47.42629792255123,FALSE
+Textile and paper machines,58.04154329472489,FALSE
+Biotechnology,62.908298128627,FALSE
+Measurement,64.7627640539246,FALSE
+Control,65.4484317796413,FALSE
+Machine tools,66.81937409229172,FALSE
+Basic communication processes,69.0496384249912,FALSE
+Other special machines,69.12843531625843,FALSE
+Analysis of biological materials,69.19976459540145,FALSE
+Thermal processes and apparatus,69.71858942982476,FALSE
+Handling,71.07028713722448,FALSE
+Medical technology,71.62051538493905,FALSE
+Civil engineering,72.86016570638034,TRUE
+"Surface technology, coating",73.64943928093794,FALSE
+Organic fine chemistry,74.54580209689614,FALSE
+Chemical engineering,75.84695098898729,FALSE
+Basic materials chemistry,76.27130321542121,FALSE
+"Furniture, games",76.74856046893966,FALSE
+Mechanical elements,77.05635927510501,FALSE
+"Electrical machinery, apparatus, energy",77.40126088144184,FALSE
+Other consumer goods,78.15578391296887,FALSE
+Environmental technology,78.29474277726308,FALSE
+"Engines, pumps, turbines",78.29744478773904,FALSE
+"Macromolecular chemistry, polymers",78.51843219053977,FALSE
+Food chemistry,78.88092691482916,TRUE
+Transport,79.05422188551124,FALSE
+Pharmaceuticals,81.18539179730875,FALSE
+"Materials, metallurgy",82.82173451724242,FALSE
